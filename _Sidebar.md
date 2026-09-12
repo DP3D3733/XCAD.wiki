@@ -1,8 +1,15 @@
-### Navegação
+### [Início](./Home)
 
-* **[Início](./Home)**
+### [Estrutura](./Estrutura)
 
-### Estrutura
-* [Estrutura](./estrutura)
-
-### Funcionalidades
+### [Sentry](./Sentry-Funcionalidades)
+* [Atualizar Efetivo](./Sentry-sentryjs-AtualizarEfetivo)
+* [Buscar OS](./Sentry-cad-BuscarOS)
+* [Cancelar Despacho](./Sentry-cad-CancelarDespacho)
+* [Notificação de Despachos Sem Sinesp CAD](./Sentry-cad-ConsultaDespachoSemCad)
+* [Notificação de BAs Pendentes](./Sentry-cad-ConsultaBasPendentes)
+* [Copiar Atendimento](./Sentry-cad-CopiarAtendimento)
+* [Filtrar Equipes](./Sentry-cad-FiltrarEquipes)
+* [PesquisaQTH](./Sentry-cad-PesquisaQTH)
+* [Ajustar a Tabela de Guarnições Disponíveis](./Sentry-cad-ajusteNomeTabelaGuarnicaoDisponivel)
+* [Atalho para os Boletins](./Sentry-cad-AtalhoBoletins)
