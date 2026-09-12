@@ -1,5 +1,3 @@
-## Estrutura
-
 ```text
 XCAD/
 ├── assets/                     # Assets utilizados
