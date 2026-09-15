@@ -10,7 +10,7 @@
 * [Notificação de BAs Pendentes](./Sentry-cad-ConsultaBasPendentes)
 * [Copiar Atendimento](./Sentry-cad-CopiarAtendimento)
 * [Filtrar Equipes](./Sentry-cad-FiltrarEquipes)
-* [PesquisaQTH](./Sentry-cad-PesquisaQTH)
+* [Pesquisa QTH](./Sentry-cad-PesquisaQTH)
 * [Ajustar a Tabela de Guarnições Disponíveis](./Sentry-cad-ajusteNomeTabelaGuarnicaoDisponivel)
 * [Atalho para os Boletins](./Sentry-cad-AtalhoBoletins)
 * [Máscara de Telefone](./Sentry-atendimento-MascaraTelefone)
