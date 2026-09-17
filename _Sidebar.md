@@ -16,3 +16,8 @@
 * [Máscara de Telefone](./Sentry-atendimento-MascaraTelefone)
 * [Modelos](./Sentry-atendimento-Modelos)
 * [Associar um Local](./Sentry-atendimento-MapaVisivel)
+* [Copiar Boletim de Atendimento](./Sentry-BA-CopiarBA)
+* [Contagem de BAs do Turno Atual](./Sentry-BA-VerificarBAsTurnoAtual)
+* [Ajuste de Horários do Despacho](./Sentry-BA-ajustarHorariosDespacho)
+* [Ajuste de Naturezas do BA](./Sentry-BA-gerarBotaoInserirOutraNatureza)
+* [Ajuste de Envolvidos](./Sentry-BA-Sentry-BA-verificarEnvolvidos)

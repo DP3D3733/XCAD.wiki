@@ -19,3 +19,11 @@ Tela de despacho e acompanhamento de equipes em atividade
 1. [Máscara de Telefone](./Sentry-atendimento-MascaraTelefone) - Permite que o campo Contato receba qualquer número, posteriormente aplicando a máscara.
 2. [Modelos](./Sentry-atendimento-Modelos) - Salvar e selecionar modelos de Atendimento Pré-preenchidos.
 3. [Associar um Local](./Sentry-atendimento-MapaVisivel) - Função auxiliar de associação de um local a outro da OS.
+
+### Boletim de Atendimento
+1. [Copiar Boletim de Atendimento](./Sentry-BA-CopiarBA) - Cópia dos dados do boletim para rápida confeção de Sinesp CAD.
+2. [Contagem de BAs do Turno Atual](./Sentry-BA-VerificarBAsTurnoAtual) - Contagem rápida de produção de BAs no Turno Atual.
+#### Assistente de Correção de BA
+3. [Ajuste de Horários do Despacho](./Sentry-BA-ajustarHorariosDespacho) - Conferência e ajuste de horários nos registros de despacho e BA.
+4. [Ajuste de Naturezas do BA](./Sentry-BA-gerarBotaoInserirOutraNatureza) - Conferência e ajuste de naturezas do BA.
+5. [Ajuste de Envolvidos](./Sentry-BA-Sentry-BA-verificarEnvolvidos) - conferência e ajuste de envolvidos.
