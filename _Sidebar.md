@@ -23,3 +23,4 @@
 * [Ajuste de Envolvidos](./Sentry-BA-Sentry-BA-verificarEnvolvidos)
 * [Ajuste de horários](./Sentry-despacho-AjustarHorarios)
 * [Copiar Despacho](./Sentry-despacho-CopiarParaCad)
+* [Filtro de Despachos Pendentes](./Sentry-despachos-FiltrarDespachosPendentes)

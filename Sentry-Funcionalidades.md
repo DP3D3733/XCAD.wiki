@@ -31,3 +31,6 @@ Tela de despacho e acompanhamento de equipes em atividade
 ### Despacho
 1. [Ajuste de horários](./Sentry-despacho-AjustarHorarios) - Função auxiliar para a função de ajustes de horários de despacho acionada presente no Boletim de Atendimento.
 2. [Copiar Despacho](./Sentry-despacho-CopiarParaCad) - Cópia dos dados do despacho para rápida confeção de Sinesp CAD.
+
+### Despachos
+1. [Filtro de Despachos Pendentes](./Sentry-despachos-FiltrarDespachosPendentes) - Função auxiliar para a funcionalidade de Notificação de Despachos Sem CAD do Sentry CAD.

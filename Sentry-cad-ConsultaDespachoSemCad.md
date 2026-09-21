@@ -5,7 +5,7 @@
 1. **Inicialização:** O usuário acessa a Central de Atendimento e Despacho (CAD) do Sentry.
 2. **Criação da Interface:** A função [`cad.js:inserirButtonDespachosSemCad()`](https://github.com/DP3D3733/XCAD/blob/main/web_accessible_resources/sentry/cad.js#L1193-L1254) adiciona quatro botões "(um pra cada Região)" no canto superior direito da tela com um ícone de arquivo e um contador.
 3. **Polling (Ciclo de Checagem):** É iniciado um intervalo contínuo de 10 segundos chamando a função [`cad.js:verificarDespachosSemCad()`](https://github.com/DP3D3733/XCAD/blob/main/web_accessible_resources/sentry/cad.js#L1256-L1302) que:
-   * Cria um intevalo de horários compreendendo as últimas 12 horas;
+   * Cria um intervalo de horários compreendendo as últimas 12 horas;
    * Recebe da função [`cad.js:listarDespachos(...)`](https://github.com/DP3D3733/XCAD/blob/main/web_accessible_resources/sentry/cad.js#L1369-L1402) todos os despachos no intervalo que devem/deveriam ter sido transcritos para o Sinesp CAD;
    * Busca com [`cad.js:buscarDespacho(id)`](https://github.com/DP3D3733/XCAD/blob/main/web_accessible_resources/sentry/cad.js#L1404-L1421) os detalhes de cada despacho;
    * Filtra os despachos excluindo aqueles com o número do Sinesp CAD ou com o comentário "QTA";
