@@ -27,3 +27,7 @@ Tela de despacho e acompanhamento de equipes em atividade
 3. [Ajuste de Horários do Despacho](./Sentry-BA-ajustarHorariosDespacho) - Conferência e ajuste de horários nos registros de despacho e BA.
 4. [Ajuste de Naturezas do BA](./Sentry-BA-gerarBotaoInserirOutraNatureza) - Conferência e ajuste de naturezas do BA.
 5. [Ajuste de Envolvidos](./Sentry-BA-Sentry-BA-verificarEnvolvidos) - conferência e ajuste de envolvidos.
+
+### Despacho
+1. [Ajuste de horários](./Sentry-despacho-AjustarHorarios) - Função auxiliar para a função de ajustes de horários de despacho acionada presente no Boletim de Atendimento.
+2. [Copiar Despacho](./Sentry-despacho-CopiarParaCad) - Cópia dos dados do despacho para rápida confeção de Sinesp CAD.

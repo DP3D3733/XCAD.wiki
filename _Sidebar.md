@@ -21,3 +21,5 @@
 * [Ajuste de Horários do Despacho](./Sentry-BA-ajustarHorariosDespacho)
 * [Ajuste de Naturezas do BA](./Sentry-BA-gerarBotaoInserirOutraNatureza)
 * [Ajuste de Envolvidos](./Sentry-BA-Sentry-BA-verificarEnvolvidos)
+* [Ajuste de horários](./Sentry-despacho-AjustarHorarios)
+* [Copiar Despacho](./Sentry-despacho-CopiarParaCad)
