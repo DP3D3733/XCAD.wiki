@@ -24,3 +24,7 @@
 * [Ajuste de horários](./Sentry-despacho-AjustarHorarios)
 * [Copiar Despacho](./Sentry-despacho-CopiarParaCad)
 * [Filtro de Despachos Pendentes](./Sentry-despachos-FiltrarDespachosPendentes)
+* [Tabela de Efetivos Customizada](./Sentry-efetivo-tabelaEfetivo)
+* [Botão para Atualizar Efetivo](./Sentry-efetivo-inserirBotaoAtualizarEfetivo)
+* [Botão para Baixar Efetivo em CSV](./Sentry-efetivo-inserirBotaoBaixarCSV)
+* [Focar na coluna de nome de guerra](./Sentry-efetivo-focarEfetivo)

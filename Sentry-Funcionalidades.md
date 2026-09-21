@@ -34,3 +34,9 @@ Tela de despacho e acompanhamento de equipes em atividade
 
 ### Despachos
 1. [Filtro de Despachos Pendentes](./Sentry-despachos-FiltrarDespachosPendentes) - Função auxiliar para a funcionalidade de Notificação de Despachos Sem CAD do Sentry CAD.
+
+### Efetivos
+1. [Tabela de Efetivos Customizada](./Sentry-efetivo-tabelaEfetivo) - Insere uma tabela de efetivo customizável.
+2. [Botão para Atualizar Efetivo](./Sentry-efetivo-inserirBotaoAtualizarEfetivo) - Insere um botão que chama a função atualizar efetivo disponível em todo o Sentry.
+3. [Botão para Baixar Efetivo em CSV](./Sentry-efetivo-inserirBotaoBaixarCSV) - Insere um botão que baixa os dados do efetivo em CSV.
+4. [Focar na coluna de nome de guerra](./Sentry-efetivo-focarEfetivo) - Caso a janela receba uma mensagem específica vinda do content_script, foca o no botão de .
